@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the 高中職 3D 校園地圖 (taiwan-highschool-3d) index.html from the university site.
+(The series-home button and the setVB guard come from the university page itself.)
 
 Usage: python3 build_hs.py <university index.html> <out index.html>
 Reads data/high115.txt (教育部 115 學年高級中等學校名錄) and data/coords.txt (code,lat,lon,src).
@@ -83,8 +84,6 @@ R = [
     ("const facts = [['縣市', s.county || '—'], [s.pub === '軍警' ? '類別' : '公私立', s.pub || '—']];",
      "const facts = [['縣市', s.county || '—'], ['類型', s.sys === 'tech' ? '技術型' : '普通型'], ['公私立', s.pub || '—']];\n"
      "  if (s.code) facts.push(['代碼', s.code]);\n  if (s.note) facts.push(['備註', s.note]);"),
-    # setVB guard: when the home map has no size (hidden pane / 3D view open) the fitted viewBox comes out negative
-    ("function setVB(v, live) { VB = v;", "function setVB(v, live) { if (!(v[2] > 0 && v[3] > 0)) return; VB = v;"),
     # WIP card: no finished campuses yet
     ('<p>目前開放完整模型的學校：</p>', '<p>3D 校園會依區域陸續建置，地圖上有 ★ 的學校代表已完成。</p>'),
     # first school / preload
