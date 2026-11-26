@@ -83,6 +83,8 @@ R = [
     ("const facts = [['縣市', s.county || '—'], [s.pub === '軍警' ? '類別' : '公私立', s.pub || '—']];",
      "const facts = [['縣市', s.county || '—'], ['類型', s.sys === 'tech' ? '技術型' : '普通型'], ['公私立', s.pub || '—']];\n"
      "  if (s.code) facts.push(['代碼', s.code]);\n  if (s.note) facts.push(['備註', s.note]);"),
+    # setVB guard: when the home map has no size (hidden pane / 3D view open) the fitted viewBox comes out negative
+    ("function setVB(v, live) { VB = v;", "function setVB(v, live) { if (!(v[2] > 0 && v[3] > 0)) return; VB = v;"),
     # WIP card: no finished campuses yet
     ('<p>目前開放完整模型的學校：</p>', '<p>3D 校園會依區域陸續建置，地圖上有 ★ 的學校代表已完成。</p>'),
     # first school / preload

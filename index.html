@@ -2817,7 +2817,7 @@ function animate(now) {
     const cx = (bb[0] + bb[2]) / 2, cy = (bb[1] + bb[3]) / 2;
     return [cx - (R[0] + rw / 2) / s, cy - (R[1] + rh / 2) / s, W / s, H / s];
   }
-  function setVB(v, live) { VB = v; svg.setAttribute('viewBox', v.map((n) => n.toFixed(2)).join(' ')); if (!live) sizeMarks(); }
+  function setVB(v, live) { if (!(v[2] > 0 && v[3] > 0)) return; VB = v; svg.setAttribute('viewBox', v.map((n) => n.toFixed(2)).join(' ')); if (!live) sizeMarks(); }
   function animateVB(to, ms = 760) {
     const from = VB.slice(), t0 = performance.now();
     cancelAnimationFrame(vbAnim); animating = true;
