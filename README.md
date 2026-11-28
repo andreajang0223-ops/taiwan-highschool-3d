@@ -2,7 +2,12 @@
 
 [臺灣校園 3D 地圖](https://andreajang0223-ops.github.io/) 系列的高中職版，與[大專院校 3D 校園地圖](https://andreajang0223-ops.github.io/taiwan-campus-3d/)共用同一套 3D 引擎與介面，主色改為青綠色、logo 改為「校舍＋升旗台」。
 
-目前所有學校的 3D 校園都顯示「施工中」，先完成全臺地圖與名單，模型之後依區域陸續補上。
+3D 校園依縣市陸續建置，地圖上有 ◆ 的學校已完成：
+
+| 縣市 | 進度 |
+|---|---|
+| 彰化縣 | 23 所全部完成；私立精誠高中已細化（建築名稱與介紹、兩座校門、校門圓環、太陽能屋頂） |
+| 其他縣市 | 施工中 |
 
 ## 首頁：全臺高中職地圖
 
@@ -33,6 +38,16 @@ const READY_META = {
 
 地圖上該校會出現 ★，點進去就會載入完整模型。
 
+## 校園模型怎麼來的（tools/gen/）
+
+1. `fetch.ps1`：在 Windows 上用 OpenStreetMap API 下載每校周邊約 800 公尺見方的圖資（`targets.txt` 列出學校代碼與座標）
+2. `tiles.ps1`：下載國土測繪中心 WMTS 圖磚——`EMAP`（臺灣通用電子地圖，取建物輪廓）與 `PHOTO2`（正射影像，人工核對用）
+3. `build_campus.py`：用 `gen.py` 把圖資轉成 3D 資料，寫進 `tools/campus/h<代碼>.json` 與 `meta.json`
+   - 校界、有名稱的建築、操場、球場、行道樹來自 OSM；OSM 沒畫到的校內建築由 `emap.py` 從電子地圖圖磚描出輪廓補上
+   - 沒有名稱的建築合併成一筆「其他校舍」，樓層依建築規模推估
+   - 細化的學校在 `build_campus.py` 裡另寫名稱、介紹、校門等細節（例如 `jingcheng()`）
+4. `tools/build_hs.py` 把 `tools/campus/` 壓縮進 `index.html` 的 `CAMPUS_Z`，並登記 `READY_META` 與 `CAMPUS_TUNING`
+
 ## 重新產生網頁（tools/）
 
 `tools/build_hs.py` 以大專院校版的 `index.html` 為底，換上高中職名單、配色與 logo：
@@ -44,7 +59,7 @@ python3 tools/build_hs.py ../taiwan-campus-3d/index.html index.html
 - `tools/data/high115.txt`：教育部 115 學年度名錄（代碼｜校名｜公私立｜縣市｜地址｜網址｜備註）
 - `tools/data/coords.txt`：學校座標與來源標記
 
-注意：用這個指令重建會覆蓋 `index.html`，已加入的 3D 模型要另外保留。
+`tools/campus/` 裡的校園模型會自動打包進去，不會遺失。
 
 ## 分類與座標說明
 
@@ -58,4 +73,6 @@ python3 tools/build_hs.py ../taiwan-campus-3d/index.html index.html
 - 學校名單：教育部統計處「高級中等學校名錄」115 學年度（stats.moe.gov.tw，政府資料開放授權條款）
 - 學校座標：© OpenStreetMap contributors（ODbL），經 Overpass API 與 Nominatim 取得
 - 縣市界線：taiwan-atlas（內政部國土測繪中心開放資料）
+- 建物輪廓與正射影像：內政部國土測繪中心 臺灣通用電子地圖、正射影像（WMTS），政府資料開放授權
+- 精誠中學校史與照片：精誠中學官網〈精誠校史〉與創校 70 週年紀念影片、維基百科
 - 3D 引擎：three.js r128

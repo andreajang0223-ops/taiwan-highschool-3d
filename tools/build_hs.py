@@ -47,11 +47,23 @@ def find(prefix, start=0):
             return i
     raise SystemExit('not found: ' + prefix)
 
+# ---------------------------------------------------------------- campus models (tools/campus/h<code>.json + meta.json)
+import base64, zlib
+CAMP = HERE / 'campus'
+cmeta = json.loads((CAMP / 'meta.json').read_text(encoding='utf-8')) if (CAMP / 'meta.json').exists() else {}
+zdata = {}
+for sid in cmeta:
+    raw = (CAMP / f'{sid}.json').read_text(encoding='utf-8')
+    zdata[sid] = base64.b64encode(zlib.compress(raw.encode('utf-8'), 9)).decode('ascii')
+print(f'{len(zdata)} campus models')
 lines[find('const CAMPUS_DATA = ')] = 'const CAMPUS_DATA = {};'
-lines[find('const CAMPUS_Z = ')] = 'const CAMPUS_Z = {};'
+lines[find('const CAMPUS_Z = ')] = 'const CAMPUS_Z = ' + json.dumps(zdata, separators=(',', ':')) + ';'
+t = find('const CAMPUS_TUNING = {')
+lines[t + 1:t + 1] = ['  ' + sid + ': ' + json.dumps(m['tune'], separators=(', ', ': ')) + ',' for sid, m in cmeta.items()]
 lines[find('const SCHOOL_LIST = ')] = 'const SCHOOL_LIST = ' + json.dumps(schools, ensure_ascii=False, separators=(',', ':')) + ';'
 a, b = find('const READY_META = {'), find('// ---- end batch6 meta ----')
-lines[a:b + 1] = ['// 3D 模型完成的學校在這裡登記（id 為 h + 學校代碼），格式同大專院校版', 'const READY_META = {};']
+lines[a:b + 1] = ['// 3D 模型完成的學校在這裡登記（id 為 h + 學校代碼）；由 tools/campus/meta.json 產生', 'const READY_META = {'] + \
+    ['  ' + sid + ': ' + json.dumps({'short': m['short'], 'facts': m['facts']}, ensure_ascii=False) + ',' for sid, m in cmeta.items()] + ['};']
 html = '\n'.join(lines)
 
 # ---------------------------------------------------------------- replacements
@@ -85,7 +97,7 @@ R = [
      "const facts = [['縣市', s.county || '—'], ['類型', s.sys === 'tech' ? '技術型' : '普通型'], ['公私立', s.pub || '—']];\n"
      "  if (s.code) facts.push(['代碼', s.code]);\n  if (s.note) facts.push(['備註', s.note]);"),
     # WIP card: no finished campuses yet
-    ('<p>目前開放完整模型的學校：</p>', '<p>3D 校園會依區域陸續建置，地圖上有 ★ 的學校代表已完成。</p>'),
+    ('<p>目前開放完整模型的學校：</p>', '<p>3D 校園會依區域陸續建置，地圖上有 ◆ 的學校代表已完成。</p>'),
     # first school / preload
     ("uniId: 'yuntech'", f"uniId: '{FIRST}'"),
     ("switchUniversity('yuntech');   // preload", f"switchUniversity('{FIRST}');   // preload"),

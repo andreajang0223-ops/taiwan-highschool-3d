@@ -1,0 +1,650 @@
+{
+ "h070301": {
+  "short": "彰化女中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 8,
+   "unnamed": 13,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 735,
+   "emap": 6
+  }
+ },
+ "h070304": {
+  "short": "員林高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣員林市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 10,
+   "unnamed": 11,
+   "tracks": 1,
+   "pitches": 2,
+   "city": 106,
+   "emap": 11
+  }
+ },
+ "h070307": {
+  "short": "彰化高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 13,
+   "unnamed": 18,
+   "tracks": 1,
+   "pitches": 4,
+   "city": 35,
+   "emap": 18
+  }
+ },
+ "h070316": {
+  "short": "鹿港高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣鹿港鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 14,
+   "tracks": 1,
+   "pitches": 2,
+   "city": 7,
+   "emap": 10
+  }
+ },
+ "h070319": {
+  "short": "溪湖高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣溪湖鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 3,
+   "unnamed": 15,
+   "tracks": 1,
+   "pitches": 10,
+   "city": 11,
+   "emap": 12
+  }
+ },
+ "h070401": {
+  "short": "彰師附工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 10,
+   "unnamed": 20,
+   "tracks": 1,
+   "pitches": 2,
+   "city": 682,
+   "emap": 19
+  }
+ },
+ "h070402": {
+  "short": "永靖高工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣永靖鄉"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 22,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 6,
+   "emap": 22
+  }
+ },
+ "h070403": {
+  "short": "二林工商",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣二林鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 1,
+   "unnamed": 20,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 3,
+   "emap": 19
+  }
+ },
+ "h070405": {
+  "short": "秀水高工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣秀水鄉"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 12,
+   "unnamed": 18,
+   "tracks": 1,
+   "pitches": 6,
+   "city": 31,
+   "emap": 9
+  }
+ },
+ "h070406": {
+  "short": "彰化高商",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 9,
+   "unnamed": 12,
+   "tracks": 1,
+   "pitches": 6,
+   "city": 33,
+   "emap": 12
+  }
+ },
+ "h070408": {
+  "short": "員林農工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣員林市"
+   ]
+  ],
+  "tune": {
+   "maxR": 286,
+   "fog": 0.00175,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 30,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 119,
+   "emap": 28
+  }
+ },
+ "h070409": {
+  "short": "員林崇實高工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣員林市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 16,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 36,
+   "emap": 10
+  }
+ },
+ "h070410": {
+  "short": "員林家商",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣員林市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 16,
+   "tracks": 0,
+   "pitches": 0,
+   "city": 90,
+   "emap": 13
+  }
+ },
+ "h070415": {
+  "short": "北斗家商",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣北斗鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 5,
+   "unnamed": 8,
+   "tracks": 0,
+   "pitches": 3,
+   "city": 17,
+   "emap": 6
+  }
+ },
+ "h071311": {
+  "short": "精誠高中",
+  "facts": [
+   [
+    "創校",
+    "1956 年"
+   ],
+   [
+    "校訓",
+    "團結、奮發、篤學、力行"
+   ],
+   [
+    "位置",
+    "彰化市林森路"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "refined",
+  "stats": {
+   "named": 3,
+   "unnamed": 13,
+   "tracks": 1,
+   "pitches": 5,
+   "city": 35,
+   "emap": 11
+  }
+ },
+ "h071317": {
+  "short": "文興高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣田中鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 5,
+   "tracks": 0,
+   "pitches": 0,
+   "city": 105,
+   "emap": 1
+  }
+ },
+ "h071318": {
+  "short": "正德高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 8,
+   "tracks": 2,
+   "pitches": 3,
+   "city": 29,
+   "emap": 3
+  }
+ },
+ "h071414": {
+  "short": "達德商工",
+  "facts": [
+   [
+    "類型",
+    "技術型"
+   ],
+   [
+    "位置",
+    "彰化縣田中鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 18,
+   "tracks": 1,
+   "pitches": 2,
+   "city": 76,
+   "emap": 4
+  }
+ },
+ "h074308": {
+  "short": "彰化藝術高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣彰化市"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 10,
+   "tracks": 0,
+   "pitches": 0,
+   "city": 49,
+   "emap": 10
+  }
+ },
+ "h074313": {
+  "short": "二林高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣二林鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 10,
+   "tracks": 0,
+   "pitches": 0,
+   "city": 0,
+   "emap": 10
+  }
+ },
+ "h074323": {
+  "short": "和美高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣和美鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 0,
+   "unnamed": 15,
+   "tracks": 1,
+   "pitches": 5,
+   "city": 256,
+   "emap": 7
+  }
+ },
+ "h074328": {
+  "short": "田中高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣田中鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 1,
+   "unnamed": 4,
+   "tracks": 1,
+   "pitches": 0,
+   "city": 128,
+   "emap": 1
+  }
+ },
+ "h074339": {
+  "short": "成功高中",
+  "facts": [
+   [
+    "類型",
+    "普通型"
+   ],
+   [
+    "位置",
+    "彰化縣溪湖鎮"
+   ]
+  ],
+  "tune": {
+   "maxR": 240,
+   "fog": 0.00208,
+   "tileRoof": "#59606a",
+   "detail": true
+  },
+  "detail_level": "osm",
+  "stats": {
+   "named": 4,
+   "unnamed": 9,
+   "tracks": 1,
+   "pitches": 3,
+   "city": 6,
+   "emap": 9
+  }
+ }
+}
